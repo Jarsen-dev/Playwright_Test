@@ -147,6 +147,14 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# --- Proyecto de práctica Playwright + Cron: carpetas de trabajo ---
+# Sesión guardada, base de datos, reportes descargados, logs y capturas.
+# Son artefactos locales que no deben versionarse; el código los recrea solo.
+auth/
+data/app.db
+data/reports/
+logs/
+
 # Environments
 .env
 .envrc
