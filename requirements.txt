@@ -1,0 +1,9 @@
+# Dependencias del proyecto de práctica Playwright + Cron.
+# Instálalas dentro de un entorno virtual:  pip install -r requirements.txt
+# Luego, SOLO en tu máquina local, una vez:  playwright install chromium
+
+playwright==1.56.0        # Automatización del navegador (auto-wait, multi-navegador).
+python-dotenv==1.2.2      # Carga credenciales/configuración desde el archivo .env.
+openpyxl==3.1.5           # Leer/escribir archivos Excel (.xlsx) para reportes.
+fastapi==0.139.0          # Framework web para el disparo "bajo demanda" (endpoint HTTP).
+uvicorn[standard]==0.51.0 # Servidor ASGI que ejecuta la app FastAPI.
